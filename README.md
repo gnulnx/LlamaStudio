@@ -633,4 +633,8 @@ LlamaStudio/
 
 ## 📄 License
 
-LLamaStudio is open-source software licensed under the [MIT License](LICENSE).
+The [license](LICENSE) permits use, modification, redistribution and commercial
+use subject to its terms, including an exclusion for Anthropic and parties
+defined in Section 2. Using this software as a tool to train a model or policy
+does not by itself put that model or policy under this license. Third-party
+materials retain their own terms.
